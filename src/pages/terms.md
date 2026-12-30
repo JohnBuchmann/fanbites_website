@@ -8,7 +8,7 @@ description: Terms of use for the FanBites mobile application and related servic
 
 **Effective date:** January 3, 2027
 
-Welcome to FanBites. These Terms of Use ("Terms") govern your use of the FanBites mobile application and related services (collectively, the "Service"), operated by [YOUR LEGAL ENTITY NAME] ("FanBites," "we," "us," or "our"). By downloading, accessing, or using the Service, you agree to these Terms. If you do not agree, do not use the Service.
+Welcome to FanBites. These Terms of Use ("Terms") govern your use of the FanBites mobile application and related services (collectively, the "Service"), operated by Buchmann Digital ("FanBites," "we," "us," or "our"). By downloading, accessing, or using the Service, you agree to these Terms. If you do not agree, do not use the Service.
 
 ## 1. What FanBites Does
 
@@ -67,11 +67,11 @@ We may modify or discontinue the Service (or any part of it) at any time. We may
 
 ## 12. Governing Law
 
-These Terms are governed by the laws of [STATE/COUNTRY], without regard to conflict-of-law principles. Any dispute arising from these Terms or the Service will be resolved in the courts of [JURISDICTION], except where applicable law requires otherwise.
+These Terms are governed by the laws of the Commonwealth of Pennsylvania, without regard to conflict-of-law principles. Any dispute arising from these Terms or the Service will be resolved in the state or federal courts located in Pennsylvania, except where applicable law requires otherwise.
 
 ## 13. Contact
 
-Questions about these Terms? Contact us at [SUPPORT EMAIL].
+Questions about these Terms? Contact us at [buchmann.dev@gmail.com](mailto:buchmann.dev@gmail.com).
 
 ---
 

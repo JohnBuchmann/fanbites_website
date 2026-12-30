@@ -118,7 +118,7 @@ Depending on where you live and applicable law, you may have rights to access or
 
 Where European Economic Area, United Kingdom, or similar data-protection rules apply, our legal bases depend on the processing: providing requested services and purchases; legitimate interests in operating, securing, and improving the Service and handling support; compliance with legal obligations; and consent where required, including for applicable optional permissions or processing. Where we rely on legitimate interests, those interests must not be overridden by your applicable rights and freedoms. Withdrawing consent does not affect earlier lawful processing.
 
-To make a request, contact **[INSERT PRIVACY CONTACT EMAIL]**. We may ask for limited information reasonably needed to verify and locate relevant records, such as a report reference or RevenueCat app-user identifier. Do not send a password or full payment-card number. Because FanBites has no named account system and much preference data stays on your device, we may be unable to identify or retrieve certain records. Legal exceptions and provider or store obligations may limit deletion or other requests.
+To make a request, contact **[buchmann.dev@gmail.com](mailto:buchmann.dev@gmail.com)**. We may ask for limited information reasonably needed to verify and locate relevant records, such as a report reference or RevenueCat app-user identifier. Do not send a password or full payment-card number. Because FanBites has no named account system and much preference data stays on your device, we may be unable to identify or retrieve certain records. Legal exceptions and provider or store obligations may limit deletion or other requests.
 
 ## 8. Security
 
